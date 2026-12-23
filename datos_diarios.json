@@ -8016,14 +8016,14 @@
     "presion_med": 960.8,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 427.0,
-    "et_mm": 0.36,
-    "viento_med": 1.6,
+    "rad_solar_max": 486.0,
+    "et_mm": 0.45,
+    "viento_med": 1.8,
     "rafaga_max": 31.4,
     "hora_rafaga": "08:20",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 5.5,
-    "registros": 101
+    "grados_frio": 5.7,
+    "registros": 104
   }
 ]
