@@ -1,0 +1,19 @@
+{
+  "folder": "porvenir_5",
+  "authorize": "13TK28",
+  "device_id": "NE14NWVkYUJKZ1NERUpMZlVoK2J6Zz09",
+  "share_id": "229578",
+  "name": "Porvenir 5",
+  "short_name": "Porvenir 5",
+  "organization": "Olmedo Agropecuaria S.A.",
+  "city": "Anta",
+  "province": "Salta",
+  "location_label": "Anta, Salta",
+  "latitude": -24.915544,
+  "longitude": -63.983675,
+  "elevation_m": 372,
+  "model": "Ecowitt (Estación Automática)",
+  "gateway_type": "Ecowitt Share",
+  "ecowitt_url": "https://www.ecowitt.net/home/share?authorize=13TK28&device_id=NE14NWVkYUJKZ1NERUpMZlVoK2J6Zz09",
+  "notes": "Anomalía detectada el 21/12/2026: el sensor de humedad relativa reportaba 1% fijo (máx 1%, mín 1%), afectando Sensación Térmica y Punto de Rocío."
+}
