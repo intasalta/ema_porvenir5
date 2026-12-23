@@ -8013,17 +8013,17 @@
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
-    "presion_med": 961.0,
+    "presion_med": 960.9,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 164.0,
-    "et_mm": 0.07,
-    "viento_med": 0.9,
-    "rafaga_max": 23.8,
-    "hora_rafaga": "07:05",
+    "rad_solar_max": 200.0,
+    "et_mm": 0.1,
+    "viento_med": 1.0,
+    "rafaga_max": 29.5,
+    "hora_rafaga": "08:05",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 4.6,
-    "registros": 84
+    "grados_frio": 4.8,
+    "registros": 87
   }
 ]
