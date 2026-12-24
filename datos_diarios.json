@@ -8013,7 +8013,7 @@
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
-    "presion_med": 958.6,
+    "presion_med": 958.5,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 933.0,
@@ -8023,7 +8023,7 @@
     "hora_rafaga": "18:40",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 17.8,
-    "registros": 239
+    "grados_frio": 18.0,
+    "registros": 242
   }
 ]
