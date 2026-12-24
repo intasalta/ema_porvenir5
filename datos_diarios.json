@@ -8029,24 +8029,24 @@
   {
     "fecha": "2026-12-24",
     "temp_media": 33.0,
-    "temp_max": 36.3,
-    "hora_max": "00:00",
+    "temp_max": 36.6,
+    "hora_max": "11:30",
     "temp_min": 29.9,
     "hora_min": "06:45",
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
-    "presion_med": 960.4,
+    "presion_med": 960.5,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 796.0,
-    "et_mm": 1.3,
+    "rad_solar_max": 827.0,
+    "et_mm": 1.46,
     "viento_med": 0.4,
     "rafaga_max": 21.9,
     "hora_rafaga": "00:45",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 7.0,
-    "registros": 132
+    "grados_frio": 7.2,
+    "registros": 135
   }
 ]
