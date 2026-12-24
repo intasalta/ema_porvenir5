@@ -8036,7 +8036,7 @@
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
-    "presion_med": 960.8,
+    "presion_med": 960.7,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 939.0,
@@ -8046,7 +8046,7 @@
     "hora_rafaga": "00:45",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 14.6,
-    "registros": 234
+    "grados_frio": 14.8,
+    "registros": 237
   }
 ]
