@@ -8036,17 +8036,17 @@
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
-    "presion_med": 960.0,
+    "presion_med": 960.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 625.0,
-    "et_mm": 0.76,
+    "rad_solar_max": 674.0,
+    "et_mm": 0.89,
     "viento_med": 0.4,
     "rafaga_max": 21.9,
     "hora_rafaga": "00:45",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 6.2,
-    "registros": 120
+    "grados_frio": 6.4,
+    "registros": 123
   }
 ]
