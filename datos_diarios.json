@@ -8028,11 +8028,11 @@
   },
   {
     "fecha": "2026-12-24",
-    "temp_media": 33.7,
+    "temp_media": 33.6,
     "temp_max": 36.3,
     "hora_max": "00:00",
-    "temp_min": 31.6,
-    "hora_min": "04:25",
+    "temp_min": 31.5,
+    "hora_min": "04:45",
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
@@ -8046,7 +8046,7 @@
     "hora_rafaga": "00:45",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 3.0,
-    "registros": 56
+    "grados_frio": 3.1,
+    "registros": 59
   }
 ]
