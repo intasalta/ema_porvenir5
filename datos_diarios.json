@@ -8018,12 +8018,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 933.0,
     "et_mm": 4.94,
-    "viento_med": 3.5,
+    "viento_med": 3.4,
     "rafaga_max": 34.9,
     "hora_rafaga": "18:40",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 16.3,
-    "registros": 218
+    "grados_frio": 16.5,
+    "registros": 221
   }
 ]
