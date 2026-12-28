@@ -8059,17 +8059,17 @@
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
-    "presion_med": 969.9,
+    "presion_med": 969.8,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1015.0,
-    "et_mm": 4.61,
+    "et_mm": 4.66,
     "viento_med": 0.4,
     "rafaga_max": 20.1,
     "hora_rafaga": "13:05",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 4.6,
-    "registros": 110
+    "grados_frio": 4.8,
+    "registros": 113
   }
 ]
