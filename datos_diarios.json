@@ -8063,13 +8063,13 @@
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1015.0,
-    "et_mm": 4.31,
+    "et_mm": 4.34,
     "viento_med": 0.3,
     "rafaga_max": 20.1,
     "hora_rafaga": "13:05",
     "dir_dom": "E",
     "grados_calor": 0.0,
     "grados_frio": 4.0,
-    "registros": 97
+    "registros": 98
   }
 ]
