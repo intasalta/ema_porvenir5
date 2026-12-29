@@ -8082,17 +8082,17 @@
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
-    "presion_med": 964.3,
+    "presion_med": 964.2,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1156.0,
-    "et_mm": 5.31,
-    "viento_med": 1.3,
+    "et_mm": 5.32,
+    "viento_med": 1.2,
     "rafaga_max": 23.8,
     "hora_rafaga": "15:35",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 7.7,
-    "registros": 205
+    "grados_frio": 7.9,
+    "registros": 208
   }
 ]
