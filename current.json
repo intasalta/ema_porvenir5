@@ -1,7 +1,7 @@
 {
-  "ts": 1798514400,
+  "ts": 1798515300,
   "station_date": "29/12/2026",
-  "station_time": "00:20",
+  "station_time": "00:35",
   "source": "ecowitt_share",
   "share_id": "229578",
   "temp_out": 26.7,
@@ -49,8 +49,8 @@
   "hi_monthly_humidity": 1.0,
   "low_yearly_humidity": 1.0,
   "hi_yearly_humidity": 1.0,
-  "low_barometer": 967.8,
-  "low_barometer_time": "00:05",
+  "low_barometer": 967.7,
+  "low_barometer_time": "00:30",
   "hi_barometer": 967.9,
   "hi_barometer_time": "00:00",
   "low_monthly_barometer": 958.5,
@@ -59,7 +59,8 @@
   "hi_monthly_wind_speed": 43.9,
   "hi_yearly_wind_speed": 64.4,
   "sensor_alerts": [
-    "Sensor de humedad reportando valor anómalo (1%). Revisar sonda exterior (afecta Sensación Térmica y Punto de Rocío)."
+    "Sensor de humedad reportando valor anómalo (1%). Revisar sonda exterior (afecta Sensación Térmica y Punto de Rocío).",
+    "La última lectura de tabla solo registró presión barométrica; se muestran los últimos valores exteriores válidos."
   ],
-  "generated_at": "2026-12-29 00:30:48"
+  "generated_at": "2026-12-29 00:45:39"
 }
