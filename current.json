@@ -1,7 +1,7 @@
 {
-  "ts": 1798522500,
+  "ts": 1798523400,
   "station_date": "29/12/2026",
-  "station_time": "02:35",
+  "station_time": "02:50",
   "source": "ecowitt_share",
   "share_id": "229578",
   "temp_out": 26.7,
@@ -62,5 +62,5 @@
     "Sensor de humedad reportando valor anómalo (1%). Revisar sonda exterior (afecta Sensación Térmica y Punto de Rocío).",
     "La última lectura de tabla solo registró presión barométrica; se muestran los últimos valores exteriores válidos."
   ],
-  "generated_at": "2026-12-29 02:45:40"
+  "generated_at": "2026-12-29 03:01:11"
 }
