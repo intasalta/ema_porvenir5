@@ -1,7 +1,7 @@
 {
-  "ts": 1798530600,
+  "ts": 1798531200,
   "station_date": "29/12/2026",
-  "station_time": "04:50",
+  "station_time": "05:00",
   "source": "ecowitt_share",
   "share_id": "229578",
   "temp_out": 26.7,
@@ -49,8 +49,8 @@
   "hi_monthly_humidity": 1.0,
   "low_yearly_humidity": 1.0,
   "hi_yearly_humidity": 1.0,
-  "low_barometer": 965.7,
-  "low_barometer_time": "04:50",
+  "low_barometer": 965.6,
+  "low_barometer_time": "04:55",
   "hi_barometer": 967.9,
   "hi_barometer_time": "00:00",
   "low_monthly_barometer": 958.5,
@@ -62,5 +62,5 @@
     "Sensor de humedad reportando valor anómalo (1%). Revisar sonda exterior (afecta Sensación Térmica y Punto de Rocío).",
     "La última lectura de tabla solo registró presión barométrica; se muestran los últimos valores exteriores válidos."
   ],
-  "generated_at": "2026-12-29 05:01:05"
+  "generated_at": "2026-12-29 05:15:41"
 }
