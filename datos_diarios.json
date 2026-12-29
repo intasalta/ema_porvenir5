@@ -8051,7 +8051,7 @@
   },
   {
     "fecha": "2026-12-28",
-    "temp_media": 30.0,
+    "temp_media": 29.9,
     "temp_max": 33.2,
     "hora_max": "17:45",
     "temp_min": 24.3,
@@ -8069,7 +8069,7 @@
     "hora_rafaga": "13:05",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 7.2,
-    "registros": 166
+    "grados_frio": 7.3,
+    "registros": 168
   }
 ]
