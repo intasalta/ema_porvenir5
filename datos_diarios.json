@@ -8108,14 +8108,14 @@
     "presion_med": 961.8,
     "lluvia_mm": 1.5,
     "lluvia_max_intensidad": 3.0,
-    "rad_solar_max": 22.0,
-    "et_mm": 0.0,
+    "rad_solar_max": 27.0,
+    "et_mm": 0.01,
     "viento_med": 2.6,
     "rafaga_max": 27.7,
     "hora_rafaga": "00:00",
     "dir_dom": "NNW",
     "grados_calor": 0.0,
     "grados_frio": 1.9,
-    "registros": 77
+    "registros": 79
   }
 ]
