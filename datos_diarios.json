@@ -8105,17 +8105,17 @@
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
-    "presion_med": 962.0,
+    "presion_med": 962.1,
     "lluvia_mm": 1.5,
     "lluvia_max_intensidad": 3.0,
-    "rad_solar_max": 206.0,
-    "et_mm": 0.08,
+    "rad_solar_max": 266.0,
+    "et_mm": 0.12,
     "viento_med": 2.2,
     "rafaga_max": 27.7,
     "hora_rafaga": "00:00",
     "dir_dom": "NNW",
     "grados_calor": 0.0,
-    "grados_frio": 2.2,
-    "registros": 91
+    "grados_frio": 2.3,
+    "registros": 94
   }
 ]
