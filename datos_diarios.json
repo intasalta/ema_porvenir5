@@ -8123,8 +8123,8 @@
     "temp_media": 22.5,
     "temp_max": 24.0,
     "hora_max": "00:00",
-    "temp_min": 21.6,
-    "hora_min": "06:05",
+    "temp_min": 21.5,
+    "hora_min": "06:15",
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
@@ -8139,6 +8139,6 @@
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 1.1,
-    "registros": 72
+    "registros": 74
   }
 ]
