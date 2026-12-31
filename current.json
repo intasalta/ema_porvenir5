@@ -1,23 +1,23 @@
 {
-  "ts": 1798680900,
+  "ts": 1798681200,
   "station_date": "30/12/2026",
-  "station_time": "22:35",
+  "station_time": "22:40",
   "source": "ecowitt_share",
   "share_id": "229578",
-  "temp_out": 24.8,
+  "temp_out": 24.7,
   "hum_out": 1.0,
   "dew_point": -35.0,
-  "heat_index": 24.8,
-  "wind_chill": 24.8,
-  "thw_index": 24.8,
-  "thsw_index": 24.8,
+  "heat_index": 24.7,
+  "wind_chill": 24.7,
+  "thw_index": 24.7,
+  "thsw_index": 24.7,
   "temp_in": null,
   "hum_in": null,
-  "wind_speed": 7.0,
-  "wind_speed_10m": 9.7,
-  "wind_gust_10m": 18.3,
-  "wind_deg": 143,
-  "wind_dir": "SE",
+  "wind_speed": 8.5,
+  "wind_speed_10m": 8.4,
+  "wind_gust_10m": 16.6,
+  "wind_deg": 118,
+  "wind_dir": "ESE",
   "bar": 978.8,
   "bar_abs": 978.8,
   "bar_trend": "Subiendo rápidamente",
@@ -61,5 +61,5 @@
   "sensor_alerts": [
     "Sensor de humedad reportando valor anómalo (1%). Revisar sonda exterior (afecta Sensación Térmica y Punto de Rocío)."
   ],
-  "generated_at": "2026-12-30 22:45:44"
+  "generated_at": "2026-12-30 22:51:53"
 }
