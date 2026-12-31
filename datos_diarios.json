@@ -8105,18 +8105,18 @@
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
-    "presion_med": 968.0,
+    "presion_med": 968.2,
     "lluvia_mm": 1.5,
     "lluvia_max_intensidad": 3.0,
     "rad_solar_max": 1252.0,
     "et_mm": 3.98,
-    "viento_med": 8.4,
+    "viento_med": 8.3,
     "rafaga_max": 53.3,
     "hora_rafaga": "12:20",
     "dir_dom": "SSW",
     "grados_calor": 0.0,
-    "grados_frio": 8.4,
-    "registros": 269
+    "grados_frio": 8.5,
+    "registros": 273
   },
   {
     "fecha": "2026-12-31",
@@ -8128,7 +8128,7 @@
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
-    "presion_med": 978.5,
+    "presion_med": 978.6,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -8139,6 +8139,6 @@
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 1.1,
-    "registros": 68
+    "registros": 69
   }
 ]
