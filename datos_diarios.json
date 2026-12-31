@@ -8120,7 +8120,7 @@
   },
   {
     "fecha": "2026-12-31",
-    "temp_media": 22.8,
+    "temp_media": 22.7,
     "temp_max": 24.0,
     "hora_max": "00:00",
     "temp_min": 22.1,
@@ -8138,7 +8138,7 @@
     "hora_rafaga": "00:00",
     "dir_dom": "SW",
     "grados_calor": 0.0,
-    "grados_frio": 0.8,
-    "registros": 50
+    "grados_frio": 0.9,
+    "registros": 53
   }
 ]
