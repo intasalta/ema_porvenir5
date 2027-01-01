@@ -8136,9 +8136,9 @@
     "viento_med": 3.5,
     "rafaga_max": 23.8,
     "hora_rafaga": "18:20",
-    "dir_dom": "S",
+    "dir_dom": "SSE",
     "grados_calor": 0.0,
     "grados_frio": 6.7,
-    "registros": 254
+    "registros": 257
   }
 ]
