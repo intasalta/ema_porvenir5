@@ -8151,17 +8151,17 @@
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
-    "presion_med": 976.0,
+    "presion_med": 975.9,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
     "et_mm": 0.0,
-    "viento_med": 1.9,
-    "rafaga_max": 9.3,
-    "hora_rafaga": "01:45",
+    "viento_med": 2.6,
+    "rafaga_max": 13.0,
+    "hora_rafaga": "02:05",
     "dir_dom": "E",
     "grados_calor": 0.0,
-    "grados_frio": 0.5,
-    "registros": 20
+    "grados_frio": 0.6,
+    "registros": 23
   }
 ]
