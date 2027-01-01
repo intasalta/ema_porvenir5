@@ -8138,16 +8138,16 @@
     "hora_rafaga": "18:20",
     "dir_dom": "SSE",
     "grados_calor": 0.0,
-    "grados_frio": 6.8,
-    "registros": 260
+    "grados_frio": 6.9,
+    "registros": 264
   },
   {
     "fecha": "2027-01-01",
-    "temp_media": 25.0,
+    "temp_media": 24.9,
     "temp_max": 25.3,
     "hora_max": "00:00",
-    "temp_min": 24.8,
-    "hora_min": "00:15",
+    "temp_min": 24.7,
+    "hora_min": "00:25",
     "hum_media": 1.0,
     "hum_max": 1.0,
     "hum_min": 1.0,
@@ -8162,6 +8162,6 @@
     "dir_dom": "SSE",
     "grados_calor": 0.0,
     "grados_frio": 0.1,
-    "registros": 5
+    "registros": 6
   }
 ]
