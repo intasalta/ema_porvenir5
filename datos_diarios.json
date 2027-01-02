@@ -8178,13 +8178,13 @@
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1184.0,
-    "et_mm": 1.64,
-    "viento_med": 1.9,
+    "et_mm": 1.71,
+    "viento_med": 2.0,
     "rafaga_max": 23.8,
     "hora_rafaga": "10:20",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 3.4,
-    "registros": 99
+    "grados_frio": 3.5,
+    "registros": 102
   }
 ]
