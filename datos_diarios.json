@@ -8156,12 +8156,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1198.0,
     "et_mm": 5.04,
-    "viento_med": 5.5,
+    "viento_med": 5.4,
     "rafaga_max": 23.8,
     "hora_rafaga": "03:10",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 8.9,
-    "registros": 227
+    "grados_frio": 9.0,
+    "registros": 230
   }
 ]
